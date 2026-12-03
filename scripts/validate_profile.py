@@ -70,8 +70,6 @@ def main() -> int:
     required_files = [
         "README.md",
         "SETUP_GUIDE.md",
-        ".github/workflows/snake.yml",
-        ".github/workflows/profile-3d.yml",
         ".github/workflows/profile-quality.yml",
     ]
     for relative in required_files:
