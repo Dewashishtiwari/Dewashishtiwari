@@ -22,25 +22,6 @@ I have contributed to the Clean Air Fund black carbon project in collaboration w
 - [District-level PM₂.₅ pollution and WBGT hazard and vulnerability levels across India](https://doi.org/10.5281/zenodo.14956180) (2025). Zenodo.
 - [Paired WRF-Chem simulations with and without aerosol effects for assessment of heat stress](https://doi.org/10.5281/zenodo.20757232) (2026). Zenodo.
 
-## Ongoing manuscripts
-
-- Contrasting source influence on PM₂.₅ mortality in rural and urban India: Insights for efficacious PM₂.₅ mitigation. *Journal of Hazardous Materials Advances* — under revision.
-- Economic Valuation of the Health and Climate Impacts of BC emissions in India — in submission.
-- Absorbing aerosols exacerbating temperature extremes in India: Regional aspects of the air pollution–climate nexus — in preparation.
-- Absorbing aerosols influence on the intensity, duration, and frequency of heatwaves over India: A copula modelling approach — in preparation.
-
-## Research methods and computational expertise
-
-| Area | Methods and tools |
-| --- | --- |
-| Atmospheric modelling | WRF, WRF-Chem; aerosol–radiation interactions, radiative heating, surface energy fluxes, atmospheric circulation, moisture transport, emission sensitivity experiments, planetary boundary-layer parameterizations |
-| Climate and observational data | ECHAM-HAM output, CanESM2 projections, ERA5, MERRA-2, IMD, OMI, Landsat TM/OLI; climate-extreme diagnostics and model–observation evaluation |
-| Emissions and air quality | SMoG-India, CEDS, GFED; emission processing, source attribution, India-InMAP and source–receptor matrices (ISRM) |
-| Statistics and machine learning | Multivariate regression, MR-BRT, NARX neural networks, Levenberg–Marquardt optimization, SDSM; copula modelling (ongoing research) |
-| Scientific programming | Python (NumPy, pandas, SciPy, xarray, scikit-learn), MATLAB, Linux, high-performance computing, Git |
-| Geospatial and health analysis | QGIS, Google Earth Engine, population exposure, PM₂.₅-attributable mortality, vulnerability assessment |
-| Visualization | Matplotlib, Cartopy |
-
 ## Education
 
 - PhD in Climate Studies, IIT Bombay (2022–present). Advisor: Prof. Chandra Venkataraman.
