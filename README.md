@@ -2,7 +2,14 @@
 
 PhD researcher, Centre for Climate Studies, Indian Institute of Technology Bombay, India.
 
-[Academic website](https://dewashishtiwari.github.io) · [Google Scholar](https://scholar.google.com/citations?user=yhNojn8AAAAJ) · [LinkedIn](https://www.linkedin.com/in/dewashish-tiwari-4903a4145/) · [Email](mailto:dewashishtiwari07@gmail.com)
+[Academic website](https://dewashishtiwari.github.io) · [Google Scholar](https://scholar.google.com/citations?user=yhNojn8AAAAJ) · [LinkedIn](https://www.linkedin.com/in/dewashish-tiwari-4903a4145/) · [ORCID](https://orcid.org/0000-0001-9033-0799) · [Email](mailto:dewashishtiwari07@gmail.com)
+
+## Academic profiles
+
+- [IIT Bombay — Centre for Climate Studies](https://www.climate.iitb.ac.in/index.php/phd-students/dewashish/)
+- [ARCH-India — researcher profile](https://www.arch-india.org/researchers/dewashish-tiwari)
+- [ORCID — 0000-0001-9033-0799](https://orcid.org/0000-0001-9033-0799)
+- [Academia.edu](https://iitbombay.academia.edu/DewashishTiwari)
 
 ## Research
 
@@ -21,6 +28,11 @@ I have contributed to the Clean Air Fund black carbon project in collaboration w
 
 - [District-level PM₂.₅ pollution and WBGT hazard and vulnerability levels across India](https://doi.org/10.5281/zenodo.14956180) (2025). Zenodo.
 - [Paired WRF-Chem simulations with and without aerosol effects for assessment of heat stress](https://doi.org/10.5281/zenodo.20757232) (2026). Zenodo.
+
+## Conference research
+
+- [Contrasting sources of air pollution exposure and associated mortality in rural and urban India](https://meetingorganizer.copernicus.org/EGU26/EGU26-3168.html), EGU General Assembly 2026.
+- [Absorbing aerosols and rising dry–moist heat extremes over India](https://meetingorganizer.copernicus.org/EGU26/EGU26-21786.html), EGU General Assembly 2026 (co-author).
 
 ## Education
 
