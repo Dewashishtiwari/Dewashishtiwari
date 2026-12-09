@@ -5,6 +5,8 @@ A curated starting point for climate extremes, air pollution, aerosol–climate 
 - [Historical data archives](DATASETS.md): 44 entries
 - [Atmospheric models and software](MODELS.md): 38 entries
 - [Scientific workflows](WORKFLOWS.md)
+- [Physical process literature](READING.md)
+- [Model and reanalysis variable crosswalk](VARIABLES.md)
 - [Dataset metadata CSV](datasets.csv)
 - [Model/software CSV](models.csv)
 
