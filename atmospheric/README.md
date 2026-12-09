@@ -26,6 +26,18 @@ p = hybrid_pressure(a, b, ps)
 burden = column_burden(q, p)
 ```
 
+## NetCDF files
+
+```bash
+python -m atmosdiag.cli burden model.nc bc_column.nc \
+    --variable BC --a hyai --b hybi --ps aps --level lev --interface ilev
+
+python -m atmosdiag.cli stations wrfout.nc stations.nc \
+    --variable PM25 --stations stations.csv --max-km 25
+```
+
+Use the variable names in the actual files. The burden command expects kg/kg mass ratios, Pa for both surface pressure and the a coefficient, and dimensionless b. The station CSV must contain `station,lat,lon`. WRF moving nests and staggered fields are not supported.
+
 Array conventions: vertical dimension last for column calculations; latitude and longitude last for emissions. SI units unless noted. Missing layers are not interpreted as zero burden. See each function's docstring for the exact input convention.
 
 The examples are synthetic tests of the numerical methods. These scripts are independent reference implementations, not reproduction code for the linked publications or model-specific validated adapters. Check actual model metadata (especially dry-air versus moist-air mixing ratios, hybrid coefficients and flux direction). No model binaries or restricted data are included.
