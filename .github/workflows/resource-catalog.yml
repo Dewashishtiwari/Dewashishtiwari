@@ -1,0 +1,23 @@
+name: Scientific resource catalog validation
+on:
+  push:
+    paths:
+      - 'resources/**'
+      - '.github/workflows/resource-catalog.yml'
+  pull_request:
+    paths:
+      - 'resources/**'
+  workflow_dispatch:
+  schedule:
+    - cron: '31 5 * * 3'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python resources/validate_catalog.py

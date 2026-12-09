@@ -17,6 +17,18 @@ My research examines the physical mechanisms linking atmospheric aerosols, regio
 
 I have contributed to the Clean Air Fund black carbon project in collaboration with Duke University, and to India-InMAP development in collaboration with UC Berkeley, the University of Washington and CSTEP.
 
+## Open scientific computing and resources
+
+| Resource | Scope |
+| --- | --- |
+| [Heatwaves](https://github.com/Dewashishtiwari/Heatwaves) | Reference Python utilities for heatwave detection, wet-bulb temperature, aerosol diagnostics, model skill and compound hazards |
+| [Historical climate and air-pollution data](resources/DATASETS.md) | 44 curated data sources, including long-term archives, observations, satellite products, emissions and population |
+| [Atmospheric models and scientific software](resources/MODELS.md) | 38 external modelling and analysis resources with original provider links |
+| [Research workflows and data provenance](resources/WORKFLOWS.md) | Practical research recipes, data governance and scientific validation |
+| [Machine-readable catalogs](resources/) | CSV inventories for programmatic resource discovery |
+
+The catalogs link to original providers; third-party models and data are not presented as my own software or redistributed here. Reference utilities are distinct from publication reproduction packages.
+
 ## Peer-reviewed publications
 
 1. **Tiwari, D.**, Sharma, A., Dhasmana, M., Mondal, A., & Venkataraman, C. (2026). [Black carbon aerosols intensified India’s 2015 mega heatwave and expanded heat stress exposure](https://doi.org/10.1038/s43247-026-04157-9). *Communications Earth & Environment*.
