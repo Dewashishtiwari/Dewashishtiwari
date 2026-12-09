@@ -1,23 +1,29 @@
 # Dewashish Tiwari
 
-**Aerosols, atmospheric chemistry and regional climate**
+Aerosols, atmospheric chemistry and climate | IIT Bombay
 
-Centre for Climate Studies, Indian Institute of Technology Bombay
+[Website](https://dewashishtiwari.github.io) · [Google Scholar](https://scholar.google.com/citations?user=yhNojn8AAAAJ) · [ORCID](https://orcid.org/0000-0001-9033-0799)
 
-[Website](https://dewashishtiwari.github.io) · [Google Scholar](https://scholar.google.com/citations?user=yhNojn8AAAAJ) · [ORCID](https://orcid.org/0000-0001-9033-0799) · [LinkedIn](https://www.linkedin.com/in/dewashish-tiwari-4903a4145/)
+## Code
 
-I study the influence of anthropogenic aerosols on regional climate, with particular interest in absorbing aerosols, radiative forcing and dry and humid heat extremes over India. My work combines regional and global atmospheric models, satellite retrievals, reanalysis and ground-based observations. A related research theme is the coincidence of heat and particulate air pollution, and its implications for population exposure and health.
+[**Heatwaves**](https://github.com/Dewashishtiwari/Heatwaves) — Python scripts for heat extremes, aerosol experiments and heat–PM₂.₅ events.
 
-## Research
+```bash
+git clone https://github.com/Dewashishtiwari/Heatwaves.git
+cd Heatwaves
+python -m pip install -r requirements.txt
+python examples/make_demo_data.py demo
+python -m science.cli compound demo/heat.nc demo/pm.nc demo/joint.nc --baseline 1981:2010 --evaluation 2011:2020
+```
 
-| Theme | Scientific questions |
+| Script | Purpose |
 | --- | --- |
-| Aerosol–climate interactions | Black carbon absorption, aerosol–radiation and aerosol–cloud interactions, atmospheric heating and surface energy exchange |
-| Climate extremes | Pre-monsoon dry and humid heat, land–atmosphere coupling and regional circulation |
-| Air pollution | PM₂.₅ sources, chemical transport, boundary-layer processes and emission mitigation |
-| Compound hazards and health | Joint heat–pollution extremes, population exposure, rural–urban disparities |
-
-**Models and data:** WRF-Chem · ECHAM-HAM · IMD · ERA5 · MERRA-2 · satellite aerosol products · sectoral emission inventories
+| [compound_grid.py](https://github.com/Dewashishtiwari/Heatwaves/blob/main/science/compound_grid.py) | Joint heat–PM₂.₅ exceedances with bootstrap intervals |
+| [paired_grid.py](https://github.com/Dewashishtiwari/Heatwaves/blob/main/science/paired_grid.py) | Paired seasonal model responses |
+| [radiation.py](https://github.com/Dewashishtiwari/Heatwaves/blob/main/science/radiation.py) | Aerosol experiments and energy balance |
+| [heat.py](https://github.com/Dewashishtiwari/Heatwaves/blob/main/science/heat.py) | Heatwave and wet-bulb calculations |
+| [wrf.py](https://github.com/Dewashishtiwari/Heatwaves/blob/main/science/wrf.py) | WRF output processing |
+| [All scripts and tests](https://github.com/Dewashishtiwari/Heatwaves) | NetCDF examples and other diagnostics |
 
 ## Publications
 
@@ -31,24 +37,8 @@ I study the influence of anthropogenic aerosols on regional climate, with partic
 - [District-level PM₂.₅ pollution and WBGT hazard and vulnerability levels across India](https://doi.org/10.5281/zenodo.14956180) (2025). Zenodo.
 - [Paired WRF-Chem simulations with and without aerosol effects for assessment of heat stress](https://doi.org/10.5281/zenodo.20757232) (2026). Zenodo.
 
-## Code and reference material
+## Resources
 
-| | |
-| --- | --- |
-| [Heatwaves](https://github.com/Dewashishtiwari/Heatwaves) | Daily heat extremes, humid heat and compound-event diagnostics |
-| [Aerosol perturbation experiments](https://github.com/Dewashishtiwari/Heatwaves/blob/main/docs/aerosol_experiments.md) | ARI/ACI contrasts, surface energy balance and experimental interpretation |
-| [Atmospheric model diagnostics](https://github.com/Dewashishtiwari/Heatwaves/tree/main/science) | Radiation, regional averaging, WRF post-processing and trend analysis |
-| [Historical datasets](resources/DATASETS.md) | Climate records, aerosol observations, atmospheric reanalyses and emissions |
-| [Models and software](resources/MODELS.md) | Atmospheric chemistry, Earth system models and scientific computing |
-| [Methods and literature](resources/READING.md) | Selected references and technical documentation |
-| [Atmospheric variable crosswalk](resources/VARIABLES.md) | WRF, ERA5 and CF fields, units and sign conventions |
-| [Data processing notes](resources/WORKFLOWS.md) | Conventions, quality control and reproducibility |
+[Data archives](resources/DATASETS.md) · [Models and software](resources/MODELS.md) · [Variable names and units](resources/VARIABLES.md) · [References](resources/READING.md)
 
-The code collection contains standalone reference implementations and synthetic examples. Publication-specific datasets are linked above; external model and data archives remain with their original providers.
-
-## Recent conference research
-
-- [Contrasting sources of air pollution exposure and associated mortality in rural and urban India](https://meetingorganizer.copernicus.org/EGU26/EGU26-3168.html), EGU General Assembly 2026.
-- [Absorbing aerosols and rising dry–moist heat extremes over India](https://meetingorganizer.copernicus.org/EGU26/EGU26-21786.html), EGU General Assembly 2026 (co-author).
-
-[Full academic profile and CV](https://dewashishtiwari.github.io)
+The scripts are reference implementations. Example inputs are synthetic; published research datasets are linked separately.
