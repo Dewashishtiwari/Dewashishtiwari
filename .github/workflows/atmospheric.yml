@@ -27,3 +27,4 @@ jobs:
       - run: python -m pip install -e .
       - run: python -m unittest discover -s tests -v
       - run: python examples/column_and_emissions.py
+      - run: python examples/topsis_vulnerability.py examples/vulnerability_indicators.csv examples/vulnerability_weights.json vulnerability.csv --draws 100
