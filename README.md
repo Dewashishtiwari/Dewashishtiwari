@@ -6,6 +6,8 @@ Aerosols, atmospheric chemistry and climate | IIT Bombay
 
 ## Code
 
+[**Atmospheric modelling**](atmospheric/) — WRF station extraction and pressure interpolation, hybrid-coordinate aerosol burden, conservative emissions, moisture transport, radiative heating, model skill and exposure calculations.
+
 [**Heatwaves**](https://github.com/Dewashishtiwari/Heatwaves) — Python scripts for heat extremes, aerosol experiments and heat–PM₂.₅ events.
 
 ```bash
